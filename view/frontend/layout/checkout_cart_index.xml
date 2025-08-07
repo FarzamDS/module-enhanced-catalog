@@ -1,0 +1,20 @@
+<!--
+ * checkout_cart_index.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<?xml version="1.0"?>
+<page xmlns:xsi="http:
+    <body>
+        <referenceBlock name="checkout.cart.crosssell">
+            <arguments>
+                <argument name="view_model"
+                    xsi:type="object">DS\EnhancedCatalog\ViewModel\ProductList</argument>
+            </arguments> 
+        </referenceBlock>
+    </body>
+</page>

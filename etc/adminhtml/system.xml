@@ -1,0 +1,38 @@
+<!--
+ * system.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<?xml version="1.0"?>
+<config xmlns:xsi="http:
+    <system> <!-- Configuration section -->
+        <section id="branchlevel" translate="label" type="text" sortOrder="01" showInDefault="1">
+            <class>separator-top</class>
+            <label>Branch Level Stock</label>
+            <tab>kensium</tab>
+            <resource>DS_EnhancedCatalog::branchlevel</resource>
+            <group id="stock" translate="label" type="text" sortOrder="3" showInDefault="1">
+                <label>Message to Display Stock for each Branch</label>
+                <field id="message" translate="label comment" type="text" sortOrder="1" showInDefault="1">
+                    <label>Stock Message</label>
+                </field>
+            </group>
+        </section>
+        <section id="kensiumproducts" translate="label" type="text" sortOrder="01" showInDefault="1">
+            <class>separator-top</class>
+            <label>Products</label>
+            <tab>kensium</tab>
+            <resource>DS_EnhancedCatalog::kensiumproducts</resource>
+            <group id="products" translate="label" type="text" sortOrder="3" showInDefault="1">
+                <label>Product Settings</label>
+                <field id="descriptionlength" translate="label comment" type="text" sortOrder="1" showInDefault="1">
+                    <label>Maximum Length of Description</label>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

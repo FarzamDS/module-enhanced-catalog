@@ -1,0 +1,16 @@
+<!--
+ * di.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<config xmlns:xsi="http:
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd"> <!-- Configuration section -->
+    <preference for="WeltPixel\OwlCarouselSlider\Helper\Products" type="DS\EnhancedCatalog\Helper\Products"/>
+    <type name="Magento\Catalog\Model\Product\Attribute\Repository">
+        <plugin name="process_extension_attributes_search_weight" type="DS\EnhancedCatalog\Plugin\Catalog\Model\Product\Attribute\RepositoryPlugin"/>
+    </type>
+</config>

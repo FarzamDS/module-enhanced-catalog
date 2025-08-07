@@ -1,0 +1,58 @@
+<!--
+ * catalog_product_view.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<?xml version="1.0"?>
+<page xmlns:xsi="http:
+    <body>
+        <referenceBlock name="catalog.product.related">
+            <arguments>
+                <argument name="view_model"
+                    xsi:type="object">DS\EnhancedCatalog\ViewModel\ProductList</argument>
+            </arguments>
+        </referenceBlock>
+        <referenceBlock name="product.info.upsell">
+            <arguments>
+                <argument name="view_model"
+                    xsi:type="object">DS\EnhancedCatalog\ViewModel\ProductList</argument>
+            </arguments>
+        </referenceBlock>
+        <referenceContainer name="content.aside">
+            <block class="Amasty\ShopbyBrand\Block\Catalog\Product\ProductList\MoreFrom"
+                   name="product.info.amshopby.morefrom"
+                   ifconfig="amshopby_brand/more_from_brand/enable"
+                   template="Amasty_ShopbyBrand::product/list/morefrom/items.phtml"
+                   >
+                <arguments>
+                    <argument name="type" xsi:type="string">morefrom</argument>
+                    <argument name="view_model"
+                    xsi:type="object">DS\EnhancedCatalog\ViewModel\ProductList</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+        <referenceContainer name="product.info.main">
+            <block class="Magento\Theme\Block\Html\Title" name="page.main.title" template="Magento_Theme::html/title.phtml"/>
+            <container name="page.messages" htmlTag="div" htmlClass="page messages">
+                <block class="Magento\Framework\View\Element\Template" name="ajax.message.placeholder" template="Magento_Theme::html/messages.phtml"/>
+                <block class="Magento\Framework\View\Element\Messages" name="messages" as="messages" template="Magento_Theme::messages.phtml"/>
+            </container>  
+            <block class="Magento\Catalog\Block\Product\View\Description" name="product.info.description.top" as="descriptiontop" template="Magento_Catalog::product/view/attribute.phtml">
+                <arguments>
+                    <argument name="at_call" xsi:type="string">getShortDescription</argument>
+                    <argument name="at_code" xsi:type="string">short_description</argument>
+                    <argument name="css_class" xsi:type="string">short_description</argument>
+                    <argument name="at_label" xsi:type="string">none</argument>
+                    <argument name="title" translate="true" xsi:type="string">Short Description</argument>
+                    <argument name="sort_order" xsi:type="string">10</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+        <move element="product.info.description.top" destination="product.info.main" after="page.main.title" />
+        <referenceBlock name="product.info.overview" remove="true"/>
+    </body>
+</page>

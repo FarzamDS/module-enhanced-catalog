@@ -1,0 +1,24 @@
+<!--
+ * config.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<?xml version="1.0"?>
+<config xmlns:xsi="http:
+    <default> <!-- Configuration section -->
+        <branchlevel>
+            <stock>
+                <message><![CDATA[Stock Available]]></message>
+            </stock>
+        </branchlevel>
+        <kensiumproducts>
+            <products>
+                <descriptionlength><![CDATA[20]]></descriptionlength>
+            </products>
+        </kensiumproducts>
+    </default>
+</config>
